@@ -1,0 +1,9 @@
+#!/bin/bash
+#Author : Vittumama
+#Created date : Evatta Modified:Vatta ella
+#Description: sum hanga paa
+
+for branch in Login Dashbrach setting; 
+do
+  git branch $branch ;
+done
