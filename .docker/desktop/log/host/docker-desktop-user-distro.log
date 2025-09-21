@@ -1,0 +1,50 @@
+-------------------------------------------------------------------------------->8
+[2025-09-11T12:37:46.424089697Z][docker-desktop-user-distro.version][W] failed to read component versions: open /opt/docker-desktop/componentsVersion.json: no such file or directory
+[2025-09-11T12:37:46.429547579Z][docker-desktop-user-distro.ipc] a0401439-LinuxProxyCMD -> /mnt/wsl/docker-desktop/shared-sockets/host-services/backend.sock BackendAPI
+[2025-09-11T12:37:46.430208376Z][docker-desktop-user-distro.apiproxy] Requested propagation is rprivate. Skipping mount-point propagation check for /var/run/docker.sock
+[2025-09-11T12:37:46.431037045Z][docker-desktop-user-distro.apiproxy] mounting /var/run/docker.sock to /mnt/wsl/docker-desktop-bind-mounts/Ubuntu/docker.sock
+[2025-09-11T12:37:46.432344425Z][docker-desktop-user-distro.ipc] 4cae1644-WSLIntegrationProxy -> /mnt/wsl/docker-desktop/shared-sockets/host-services/backend.sock BackendCLI
+[2025-09-11T12:37:46.432632856Z][docker-desktop-user-distro.ipc] ecf7e44a-CrossDistroService -> /var/run/docker.sock WSL2DistroProxy
+[2025-09-11T12:37:46.432683072Z][docker-desktop-user-distro.ipc] starting af65bc2e-dockerCLISock for component WSLIntegrationProxy on /var/run/docker-cli.sock
+[2025-09-11T12:37:46.432902093Z][docker-desktop-user-distro.ipc] run 9f262f18-cross-distro for component Ubuntu on /mnt/wsl/docker-desktop/shared-sockets/guest-services/distro-services/ubuntu.sock
+[2025-09-11T12:37:46.449472038Z][docker-desktop-user-distro] creating symlink for /usr/bin/docker-credential-desktop.exe
+[2025-09-11T12:37:55.255952153Z][docker-desktop-user-distro] still waiting for directory /mnt/wsl/docker-desktop/cli-tools contents after 10.016541088s
+[2025-09-11T12:37:58.263603890Z][docker-desktop-user-distro] cli tools directory /mnt/wsl/docker-desktop/cli-tools has contents
+[2025-09-11T12:37:58.263710860Z][docker-desktop-user-distro] populating cli tools from /mnt/wsl/docker-desktop/cli-tools
+[2025-09-11T12:37:58.264655330Z][docker-desktop-user-distro] creating symlink for /usr/bin/docker
+[2025-09-11T12:37:58.265869144Z][docker-desktop-user-distro] creating symlink for /usr/bin/hub-tool
+[2025-09-11T12:37:58.267704028Z][docker-desktop-user-distro] creating symlink for /usr/local/bin/kubectl
+[2025-09-11T12:37:58.271608280Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-ai
+[2025-09-11T12:37:58.272274793Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-buildx
+[2025-09-11T12:37:58.272870547Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-cloud
+[2025-09-11T12:37:58.273612594Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-compose
+[2025-09-11T12:37:58.274161762Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-debug
+[2025-09-11T12:37:58.275443016Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-desktop
+[2025-09-11T12:37:58.276071037Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-extension
+[2025-09-11T12:37:58.276617093Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-init
+[2025-09-11T12:37:58.277155886Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-mcp
+[2025-09-11T12:37:58.278000233Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-model
+[2025-09-11T12:37:58.278589243Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-sbom
+[2025-09-11T12:37:58.279093901Z][docker-desktop-user-distro] creating symlink for /usr/local/lib/docker/cli-plugins/docker-scout
+[2025-09-11T12:37:58.282939220Z][docker-desktop-user-distro] creating symlink for /usr/share/bash-completion/completions/docker
+[2025-09-11T12:37:58.285571866Z][docker-desktop-user-distro] creating symlink for /usr/share/fish/vendor_completions.d/docker.fish
+[2025-09-11T12:37:58.287521087Z][docker-desktop-user-distro] creating symlink for /usr/share/zsh/vendor-completions/_docker
+[2025-09-11T12:37:58.288726601Z][docker-desktop-user-distro] cli tools successfully installed
+[2025-09-11T12:37:58.288833260Z][docker-desktop-user-distro] creating symlink for /usr/bin/docker-compose
+[2025-09-11T12:37:58.289485871Z][docker-desktop-user-distro] docker-desktop-user-distro proxy has started
+[2025-09-11T12:37:58.840697898Z][docker-desktop-user-distro.ipc] (23d0283f-0) a0401439-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-09-11T12:37:58.842895090Z][docker-desktop-user-distro.ipc][W] (23d0283f-0) a0401439-LinuxProxyCMD C<-S ConnectionClosed POST /idle/api-call-start (2.260274ms): Post "http://ipc/idle/api-call-start": dial unix /mnt/wsl/docker-desktop/shared-sockets/host-services/backend.sock: connect: no such file or directory
+[2025-09-11T12:37:59.844088213Z][docker-desktop-user-distro.apiproxy][W] OnAPICallStart: Post "http://ipc/idle/api-call-start": dial unix /mnt/wsl/docker-desktop/shared-sockets/host-services/backend.sock: connect: no such file or directory
+[2025-09-11T12:37:59.844221113Z][docker-desktop-user-distro.apiproxy] >> HEAD /_ping
+[2025-09-11T12:37:59.844370315Z][docker-desktop-user-distro.apiproxy] << HEAD /_ping Internal Server Error: dial unix /mnt/wsl/docker-desktop/shared-sockets/guest-services/docker.proxy.sock: connect: no such file or directory (145.256µs)
+[2025-09-11T12:37:59.844598529Z][docker-desktop-user-distro.ipc] (23d0283f-2) a0401439-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"HEAD","urlPath":"/_ping","userAgent":"..."}
+[2025-09-11T12:37:59.845445664Z][docker-desktop-user-distro.ipc][W] (23d0283f-2) a0401439-LinuxProxyCMD C<-S ConnectionClosed POST /idle/api-call-stop (955.116µs): Post "http://ipc/idle/api-call-stop": dial unix /mnt/wsl/docker-desktop/shared-sockets/host-services/backend.sock: connect: no such file or directory
+[2025-09-11T12:38:02.849234321Z][docker-desktop-user-distro.apiproxy][W] OnAPICallStop: Post "http://ipc/idle/api-call-stop": dial unix /mnt/wsl/docker-desktop/shared-sockets/host-services/backend.sock: connect: no such file or directory
+[2025-09-11T12:38:12.018087754Z][docker-desktop-user-distro.ipc] (19f8167f-0-1) 9f262f18-cross-distro S<-C 0f01fc81-cross-distro-router GET /check
+[2025-09-11T12:38:12.018309712Z][docker-desktop-user-distro.ipc] (19f8167f-0-1-1) ecf7e44a-CrossDistroService C->S WSL2DistroProxy GET /desktop-diagnostics/ping
+[2025-09-11T12:38:12.020117074Z][docker-desktop-user-distro.ipc] (23d0283f-6) a0401439-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-start: {"method":"GET","urlPath":"/desktop-diagnostics/ping","userAgent":"..."}
+[2025-09-11T12:38:12.023057296Z][docker-desktop-user-distro.ipc] (23d0283f-6) a0401439-LinuxProxyCMD C<-S f50c0db0-BackendAPI POST /idle/api-call-start (3.00361ms): OK
+[2025-09-11T12:38:12.023246210Z][docker-desktop-user-distro.ipc] (23d0283f-7) a0401439-LinuxProxyCMD C->S BackendAPI POST /idle/api-call-stop: {"method":"GET","urlPath":"/desktop-diagnostics/ping","userAgent":"..."}
+[2025-09-11T12:38:12.026765540Z][docker-desktop-user-distro.ipc] (23d0283f-7) a0401439-LinuxProxyCMD C<-S f50c0db0-BackendAPI POST /idle/api-call-stop (3.566922ms): OK
+[2025-09-11T12:38:12.027169451Z][docker-desktop-user-distro.ipc] (19f8167f-0-1-1) ecf7e44a-CrossDistroService C<-S UnknownServer GET /desktop-diagnostics/ping (8.872416ms): OK
+[2025-09-11T12:38:12.027303498Z][docker-desktop-user-distro.ipc] (19f8167f-0-1) 9f262f18-cross-distro S->C 0f01fc81-cross-distro-router GET /check (9.22572ms): OK
